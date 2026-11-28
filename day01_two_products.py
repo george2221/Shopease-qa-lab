@@ -2,7 +2,7 @@ product_name1= "Wireless Mouse"
 product_name2 = "Keyboard"
 unit_price1 = 499
 unit_price2 =899
-quantity1 = 0
+quantity1 = 3
 quantity2 =2
 print("Are both quantities valid?", quantity1 >= 1 and quantity2 >= 1)
 total_price1 = unit_price1 * quantity1
